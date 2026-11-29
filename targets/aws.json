@@ -8,6 +8,14 @@
         "category": "content"
     },
     {
+        "name": "Lagos (Local Zone)",
+        "region": "af-south-1-los-1",
+        "asn": 16509,
+        "ipv4": "96.0.40.228",
+        "ipv6": false,
+        "category": "content"
+    },
+    {
         "name": "Asia Pacific (Hong Kong)",
         "region": "ap-east-1",
         "asn": 16509,
@@ -248,6 +256,14 @@
         "category": "content"
     },
     {
+        "name": "Muscat (Local Zone)",
+        "region": "me-south-1-mct-1",
+        "asn": 16509,
+        "ipv4": "15.220.161.219",
+        "ipv6": false,
+        "category": "content"
+    },
+    {
         "name": "Mexico (Central)",
         "region": "mx-central-1",
         "asn": 16509,
@@ -309,6 +325,14 @@
         "asn": 16509,
         "ipv4": "16.144.0.0",
         "ipv6": "2600:1f14:2d33:9300::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Los Angeles (Local Zone)",
+        "region": "us-west-2-lax-1",
+        "asn": 16509,
+        "ipv4": "15.253.0.254",
+        "ipv6": "2600:1f1f:766:7700::ec2",
         "category": "content"
     }
 ]
