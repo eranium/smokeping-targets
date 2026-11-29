@@ -103,5 +103,13 @@
         "ipv6": false,
         "location": false,
         "category": "content"
+    },
+    {
+        "name": "Ryamer",
+        "asn": 400587,
+        "ipv4": "85.155.231.254",
+        "ipv6": "2602:fb95:398::ffff:254",
+        "location": "Amsterdam",
+        "category": "content"
     }
 ]
