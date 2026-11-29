@@ -75,6 +75,25 @@ class Targets
                 $targetConfig .= 'host = '.$server['ipv6'].PHP_EOL.PHP_EOL;
             }
         }
+
+        $aws = json_decode(file_get_contents(__DIR__.'/../targets/aws.json'), true);
+        $targetConfig .= '#####################'.PHP_EOL.PHP_EOL.'+ AWS'.PHP_EOL;
+        $targetConfig .= 'menu = AWS'.PHP_EOL;
+        $targetConfig .= 'title = AWS EC2 Regions'.PHP_EOL.PHP_EOL;
+        foreach ($aws as $region) {
+            $targetConfig .= '++ '.$region['region'].PHP_EOL;
+            $targetConfig .= 'menu = '.$region['region'].' | '.$region['name'].PHP_EOL;
+            $targetConfig .= 'title = AWS '.$region['name'].' | '.$region['region'].' | AS'.$region['asn'].PHP_EOL;
+            $targetConfig .= 'host = '.$region['ipv4'].PHP_EOL.PHP_EOL;
+            if ($region['ipv6']) {
+                $targetConfig .= '++ '.$region['region'].'-IPV6'.PHP_EOL;
+                $targetConfig .= 'menu = '.$region['region'].' | '.$region['name'].' IPv6'.PHP_EOL;
+                $targetConfig .= 'title = AWS '.$region['name'].' | '.$region['region'].' | AS'.$region['asn'].' IPv6'.PHP_EOL;
+                $targetConfig .= 'probe = FPing6'.PHP_EOL;
+                $targetConfig .= 'host = '.$region['ipv6'].PHP_EOL.PHP_EOL;
+            }
+        }
+
         foreach ($data as $continentCode => $continent) {
             $targetConfig .= '#####################'.PHP_EOL.PHP_EOL.'+ '.$continentCode.PHP_EOL;
             $targetConfig .= 'menu = '.$continentCode.' - '.self::continentName($continentCode).PHP_EOL;
