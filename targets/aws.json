@@ -1,0 +1,338 @@
+[
+    {
+        "name": "Africa (Cape Town)",
+        "region": "af-south-1",
+        "asn": 16509,
+        "ipv4": "13.245.0.253",
+        "ipv6": "2406:da11:878:b300::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Lagos (Local Zone)",
+        "region": "af-south-1-los-1",
+        "asn": 16509,
+        "ipv4": "96.0.40.228",
+        "ipv6": false,
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Hong Kong)",
+        "region": "ap-east-1",
+        "asn": 16509,
+        "ipv4": "16.106.0.0",
+        "ipv6": "2406:da1e:4a:9b00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Taipei)",
+        "region": "ap-east-2",
+        "asn": 16509,
+        "ipv4": "43.213.3.242",
+        "ipv6": "2406:da1c:87ba:b500::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Tokyo)",
+        "region": "ap-northeast-1",
+        "asn": 16509,
+        "ipv4": "3.112.0.0",
+        "ipv6": "2406:da14:1923:da01::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Seoul)",
+        "region": "ap-northeast-2",
+        "asn": 16509,
+        "ipv4": "3.34.0.0",
+        "ipv6": "2406:da12:851:a00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Osaka)",
+        "region": "ap-northeast-3",
+        "asn": 16509,
+        "ipv4": "13.208.32.253",
+        "ipv6": "2406:da16:826:fb00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Mumbai)",
+        "region": "ap-south-1",
+        "asn": 16509,
+        "ipv4": "3.6.0.0",
+        "ipv6": "2406:da1a:38:6700::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Hyderabad)",
+        "region": "ap-south-2",
+        "asn": 16509,
+        "ipv4": "16.112.0.0",
+        "ipv6": "2406:da1b:c41:8800::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Singapore)",
+        "region": "ap-southeast-1",
+        "asn": 16509,
+        "ipv4": "3.0.0.9",
+        "ipv6": "2406:da18:943:3b00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Sydney)",
+        "region": "ap-southeast-2",
+        "asn": 16509,
+        "ipv4": "3.24.0.0",
+        "ipv6": "2406:da1c:1b59:7100::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Jakarta)",
+        "region": "ap-southeast-3",
+        "asn": 16509,
+        "ipv4": "15.232.0.0",
+        "ipv6": "2406:da19:98c:dc00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Melbourne)",
+        "region": "ap-southeast-4",
+        "asn": 16509,
+        "ipv4": "16.26.0.0",
+        "ipv6": "2406:da1f:5fe:1800::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Malaysia)",
+        "region": "ap-southeast-5",
+        "asn": 16509,
+        "ipv4": "43.216.149.220",
+        "ipv6": "2406:da10:8a27:4600::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (New Zealand)",
+        "region": "ap-southeast-6",
+        "asn": 16509,
+        "ipv4": "3.102.141.118",
+        "ipv6": "2406:da12:83be::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Asia Pacific (Thailand)",
+        "region": "ap-southeast-7",
+        "asn": 16509,
+        "ipv4": "43.208.90.158",
+        "ipv6": "2406:da14:84de:ed00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Canada (Central)",
+        "region": "ca-central-1",
+        "asn": 16509,
+        "ipv4": "3.96.0.0",
+        "ipv6": "2600:1f11:bc1:bb00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Canada West (Calgary)",
+        "region": "ca-west-1",
+        "asn": 16509,
+        "ipv4": "16.174.0.0",
+        "ipv6": "2600:1f1a:4f79:c500::ec2",
+        "category": "content"
+    },
+    {
+        "name": "China (Beijing)",
+        "region": "cn-north-1",
+        "asn": 55960,
+        "ipv4": "43.196.0.253",
+        "ipv6": "2400:7fc0:8a6e:7c00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "China (Ningxia)",
+        "region": "cn-northwest-1",
+        "asn": 135629,
+        "ipv4": "43.192.0.113",
+        "ipv6": "2404:c2c0:8f09:3100::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (Frankfurt)",
+        "region": "eu-central-1",
+        "asn": 16509,
+        "ipv4": "3.64.0.0",
+        "ipv6": "2a05:d014:82b:3800::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (Zurich)",
+        "region": "eu-central-2",
+        "asn": 16509,
+        "ipv4": "16.18.0.0",
+        "ipv6": "2a05:d019:d76:d300::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (Stockholm)",
+        "region": "eu-north-1",
+        "asn": 16509,
+        "ipv4": "13.48.0.0",
+        "ipv6": "2a05:d016:1d5:8d00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (Milan)",
+        "region": "eu-south-1",
+        "asn": 16509,
+        "ipv4": "15.160.0.0",
+        "ipv6": "2a05:d01a:eab:cd00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (Spain)",
+        "region": "eu-south-2",
+        "asn": 16509,
+        "ipv4": "15.216.0.0",
+        "ipv6": "2a05:d011:ca1:3800::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (Ireland)",
+        "region": "eu-west-1",
+        "asn": 16509,
+        "ipv4": "3.248.0.0",
+        "ipv6": "2a05:d018:1412:e800::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (London)",
+        "region": "eu-west-2",
+        "asn": 16509,
+        "ipv4": "3.8.0.0",
+        "ipv6": "2a05:d01c:a34:5200::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Europe (Paris)",
+        "region": "eu-west-3",
+        "asn": 16509,
+        "ipv4": "13.36.0.0",
+        "ipv6": "2a05:d012:46e:7e00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "European Sovereign Cloud (Germany)",
+        "region": "eusc-de-east-1",
+        "asn": 214101,
+        "ipv4": "51.72.0.0",
+        "ipv6": "2001:3fc1:81a9:f600::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Israel (Tel Aviv)",
+        "region": "il-central-1",
+        "asn": 16509,
+        "ipv4": "16.164.0.0",
+        "ipv6": "2a05:d025:16d:7200::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Middle East (UAE)",
+        "region": "me-central-1",
+        "asn": 16509,
+        "ipv4": "3.28.180.35",
+        "ipv6": "2406:da17:2b5:b900::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Middle East (Bahrain)",
+        "region": "me-south-1",
+        "asn": 16509,
+        "ipv4": "15.184.0.253",
+        "ipv6": "2a05:d01e:5f1:8a00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Muscat (Local Zone)",
+        "region": "me-south-1-mct-1",
+        "asn": 16509,
+        "ipv4": "15.220.161.219",
+        "ipv6": false,
+        "category": "content"
+    },
+    {
+        "name": "Mexico (Central)",
+        "region": "mx-central-1",
+        "asn": 16509,
+        "ipv4": "78.12.118.87",
+        "ipv6": "2600:1f17:4934:a100::ec2",
+        "category": "content"
+    },
+    {
+        "name": "South America (Sao Paulo)",
+        "region": "sa-east-1",
+        "asn": 16509,
+        "ipv4": "15.228.0.0",
+        "ipv6": "2600:1f1e:bac:700::ec2",
+        "category": "content"
+    },
+    {
+        "name": "US East (N. Virginia)",
+        "region": "us-east-1",
+        "asn": 14618,
+        "ipv4": "3.80.0.0",
+        "ipv6": "2600:1f18:1a39:d800::ec2",
+        "category": "content"
+    },
+    {
+        "name": "US East (Ohio)",
+        "region": "us-east-2",
+        "asn": 16509,
+        "ipv4": "3.12.0.0",
+        "ipv6": "2600:1f16:89e:3600::ec2",
+        "category": "content"
+    },
+    {
+        "name": "GovCloud (US-East)",
+        "region": "us-gov-east-1",
+        "asn": 8987,
+        "ipv4": "16.64.0.0",
+        "ipv6": "2600:1f15:8f0:d600::ec2",
+        "category": "content"
+    },
+    {
+        "name": "GovCloud (US-West)",
+        "region": "us-gov-west-1",
+        "asn": 8987,
+        "ipv4": "3.30.0.254",
+        "ipv6": "2600:1f12:653:cc00::ec2",
+        "category": "content"
+    },
+    {
+        "name": "US West (N. California)",
+        "region": "us-west-1",
+        "asn": 16509,
+        "ipv4": "13.52.0.0",
+        "ipv6": "2600:1f1c:4bd:f000::ec2",
+        "category": "content"
+    },
+    {
+        "name": "US West (Oregon)",
+        "region": "us-west-2",
+        "asn": 16509,
+        "ipv4": "16.144.0.0",
+        "ipv6": "2600:1f14:2d33:9300::ec2",
+        "category": "content"
+    },
+    {
+        "name": "Los Angeles (Local Zone)",
+        "region": "us-west-2-lax-1",
+        "asn": 16509,
+        "ipv4": "15.253.0.254",
+        "ipv6": "2600:1f1f:766:7700::ec2",
+        "category": "content"
+    }
+]

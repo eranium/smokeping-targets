@@ -25,6 +25,8 @@ targets
 │
 └───root.json
 │
+└───aws.json
+│
 └───$CONTINENT
 │   │
 │   └───$COUNTRY.json
@@ -37,6 +39,7 @@ targets
 |:-------:|------------------|
 |  `anycast.json`  | A fixed list of known and popular anycast targets. |
 |  `root.json`  | A fixed list of the authoritative root servers. |
+|  `aws.json`  | A fixed list of the aws regions. |
 |  `$CONTINENT`  | Directory name based on two letter ISO 3166 continent code. |
 |  `$COUNTRY`  | File containing JSON data, name based on two letter ISO 3166-1-alpha-2 country code. |
 |  `$TARGET`  | One target array containing data, stored in a big array with JSON. |
