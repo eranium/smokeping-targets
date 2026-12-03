@@ -1,5 +1,5 @@
 # Eranium SmokePing Targets Project
-# Generated on 2025-12-23 18:44:03
+# Generated on 2026-12-03 12:40:34
 # https://github.com/eranium/smokeping-targets
 
 *** Targets ***
@@ -316,6 +316,462 @@ host = 2001:dc3::35
 
 #####################
 
++ AWS
+menu = AWS
+title = AWS EC2 Regions
+
+++ af-south-1
+menu = af-south-1 | Africa (Cape Town)
+title = AWS Africa (Cape Town) | af-south-1 | AS16509
+host = 13.245.0.253
+
+++ af-south-1-IPV6
+menu = af-south-1 | Africa (Cape Town) IPv6
+title = AWS Africa (Cape Town) | af-south-1 | AS16509 IPv6
+probe = FPing6
+host = 2406:da11:878:b300::ec2
+
+++ af-south-1-los-1
+menu = af-south-1-los-1 | Lagos (Local Zone)
+title = AWS Lagos (Local Zone) | af-south-1-los-1 | AS16509
+host = 96.0.40.228
+
+++ ap-east-1
+menu = ap-east-1 | Asia Pacific (Hong Kong)
+title = AWS Asia Pacific (Hong Kong) | ap-east-1 | AS16509
+host = 16.106.0.0
+
+++ ap-east-1-IPV6
+menu = ap-east-1 | Asia Pacific (Hong Kong) IPv6
+title = AWS Asia Pacific (Hong Kong) | ap-east-1 | AS16509 IPv6
+probe = FPing6
+host = 2406:da1e:4a:9b00::ec2
+
+++ ap-east-2
+menu = ap-east-2 | Asia Pacific (Taipei)
+title = AWS Asia Pacific (Taipei) | ap-east-2 | AS16509
+host = 43.213.3.242
+
+++ ap-east-2-IPV6
+menu = ap-east-2 | Asia Pacific (Taipei) IPv6
+title = AWS Asia Pacific (Taipei) | ap-east-2 | AS16509 IPv6
+probe = FPing6
+host = 2406:da1c:87ba:b500::ec2
+
+++ ap-northeast-1
+menu = ap-northeast-1 | Asia Pacific (Tokyo)
+title = AWS Asia Pacific (Tokyo) | ap-northeast-1 | AS16509
+host = 3.112.0.0
+
+++ ap-northeast-1-IPV6
+menu = ap-northeast-1 | Asia Pacific (Tokyo) IPv6
+title = AWS Asia Pacific (Tokyo) | ap-northeast-1 | AS16509 IPv6
+probe = FPing6
+host = 2406:da14:1923:da01::ec2
+
+++ ap-northeast-2
+menu = ap-northeast-2 | Asia Pacific (Seoul)
+title = AWS Asia Pacific (Seoul) | ap-northeast-2 | AS16509
+host = 3.34.0.0
+
+++ ap-northeast-2-IPV6
+menu = ap-northeast-2 | Asia Pacific (Seoul) IPv6
+title = AWS Asia Pacific (Seoul) | ap-northeast-2 | AS16509 IPv6
+probe = FPing6
+host = 2406:da12:851:a00::ec2
+
+++ ap-northeast-3
+menu = ap-northeast-3 | Asia Pacific (Osaka)
+title = AWS Asia Pacific (Osaka) | ap-northeast-3 | AS16509
+host = 13.208.32.253
+
+++ ap-northeast-3-IPV6
+menu = ap-northeast-3 | Asia Pacific (Osaka) IPv6
+title = AWS Asia Pacific (Osaka) | ap-northeast-3 | AS16509 IPv6
+probe = FPing6
+host = 2406:da16:826:fb00::ec2
+
+++ ap-south-1
+menu = ap-south-1 | Asia Pacific (Mumbai)
+title = AWS Asia Pacific (Mumbai) | ap-south-1 | AS16509
+host = 3.6.0.0
+
+++ ap-south-1-IPV6
+menu = ap-south-1 | Asia Pacific (Mumbai) IPv6
+title = AWS Asia Pacific (Mumbai) | ap-south-1 | AS16509 IPv6
+probe = FPing6
+host = 2406:da1a:38:6700::ec2
+
+++ ap-south-2
+menu = ap-south-2 | Asia Pacific (Hyderabad)
+title = AWS Asia Pacific (Hyderabad) | ap-south-2 | AS16509
+host = 16.112.0.0
+
+++ ap-south-2-IPV6
+menu = ap-south-2 | Asia Pacific (Hyderabad) IPv6
+title = AWS Asia Pacific (Hyderabad) | ap-south-2 | AS16509 IPv6
+probe = FPing6
+host = 2406:da1b:c41:8800::ec2
+
+++ ap-southeast-1
+menu = ap-southeast-1 | Asia Pacific (Singapore)
+title = AWS Asia Pacific (Singapore) | ap-southeast-1 | AS16509
+host = 3.0.0.9
+
+++ ap-southeast-1-IPV6
+menu = ap-southeast-1 | Asia Pacific (Singapore) IPv6
+title = AWS Asia Pacific (Singapore) | ap-southeast-1 | AS16509 IPv6
+probe = FPing6
+host = 2406:da18:943:3b00::ec2
+
+++ ap-southeast-2
+menu = ap-southeast-2 | Asia Pacific (Sydney)
+title = AWS Asia Pacific (Sydney) | ap-southeast-2 | AS16509
+host = 3.24.0.0
+
+++ ap-southeast-2-IPV6
+menu = ap-southeast-2 | Asia Pacific (Sydney) IPv6
+title = AWS Asia Pacific (Sydney) | ap-southeast-2 | AS16509 IPv6
+probe = FPing6
+host = 2406:da1c:1b59:7100::ec2
+
+++ ap-southeast-3
+menu = ap-southeast-3 | Asia Pacific (Jakarta)
+title = AWS Asia Pacific (Jakarta) | ap-southeast-3 | AS16509
+host = 15.232.0.0
+
+++ ap-southeast-3-IPV6
+menu = ap-southeast-3 | Asia Pacific (Jakarta) IPv6
+title = AWS Asia Pacific (Jakarta) | ap-southeast-3 | AS16509 IPv6
+probe = FPing6
+host = 2406:da19:98c:dc00::ec2
+
+++ ap-southeast-4
+menu = ap-southeast-4 | Asia Pacific (Melbourne)
+title = AWS Asia Pacific (Melbourne) | ap-southeast-4 | AS16509
+host = 16.26.0.0
+
+++ ap-southeast-4-IPV6
+menu = ap-southeast-4 | Asia Pacific (Melbourne) IPv6
+title = AWS Asia Pacific (Melbourne) | ap-southeast-4 | AS16509 IPv6
+probe = FPing6
+host = 2406:da1f:5fe:1800::ec2
+
+++ ap-southeast-5
+menu = ap-southeast-5 | Asia Pacific (Malaysia)
+title = AWS Asia Pacific (Malaysia) | ap-southeast-5 | AS16509
+host = 43.216.149.220
+
+++ ap-southeast-5-IPV6
+menu = ap-southeast-5 | Asia Pacific (Malaysia) IPv6
+title = AWS Asia Pacific (Malaysia) | ap-southeast-5 | AS16509 IPv6
+probe = FPing6
+host = 2406:da10:8a27:4600::ec2
+
+++ ap-southeast-6
+menu = ap-southeast-6 | Asia Pacific (New Zealand)
+title = AWS Asia Pacific (New Zealand) | ap-southeast-6 | AS16509
+host = 3.102.141.118
+
+++ ap-southeast-6-IPV6
+menu = ap-southeast-6 | Asia Pacific (New Zealand) IPv6
+title = AWS Asia Pacific (New Zealand) | ap-southeast-6 | AS16509 IPv6
+probe = FPing6
+host = 2406:da12:83be::ec2
+
+++ ap-southeast-7
+menu = ap-southeast-7 | Asia Pacific (Thailand)
+title = AWS Asia Pacific (Thailand) | ap-southeast-7 | AS16509
+host = 43.208.90.158
+
+++ ap-southeast-7-IPV6
+menu = ap-southeast-7 | Asia Pacific (Thailand) IPv6
+title = AWS Asia Pacific (Thailand) | ap-southeast-7 | AS16509 IPv6
+probe = FPing6
+host = 2406:da14:84de:ed00::ec2
+
+++ ca-central-1
+menu = ca-central-1 | Canada (Central)
+title = AWS Canada (Central) | ca-central-1 | AS16509
+host = 3.96.0.0
+
+++ ca-central-1-IPV6
+menu = ca-central-1 | Canada (Central) IPv6
+title = AWS Canada (Central) | ca-central-1 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f11:bc1:bb00::ec2
+
+++ ca-west-1
+menu = ca-west-1 | Canada West (Calgary)
+title = AWS Canada West (Calgary) | ca-west-1 | AS16509
+host = 16.174.0.0
+
+++ ca-west-1-IPV6
+menu = ca-west-1 | Canada West (Calgary) IPv6
+title = AWS Canada West (Calgary) | ca-west-1 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f1a:4f79:c500::ec2
+
+++ cn-north-1
+menu = cn-north-1 | China (Beijing)
+title = AWS China (Beijing) | cn-north-1 | AS55960
+host = 43.196.0.253
+
+++ cn-north-1-IPV6
+menu = cn-north-1 | China (Beijing) IPv6
+title = AWS China (Beijing) | cn-north-1 | AS55960 IPv6
+probe = FPing6
+host = 2400:7fc0:8a6e:7c00::ec2
+
+++ cn-northwest-1
+menu = cn-northwest-1 | China (Ningxia)
+title = AWS China (Ningxia) | cn-northwest-1 | AS135629
+host = 43.192.0.113
+
+++ cn-northwest-1-IPV6
+menu = cn-northwest-1 | China (Ningxia) IPv6
+title = AWS China (Ningxia) | cn-northwest-1 | AS135629 IPv6
+probe = FPing6
+host = 2404:c2c0:8f09:3100::ec2
+
+++ eu-central-1
+menu = eu-central-1 | Europe (Frankfurt)
+title = AWS Europe (Frankfurt) | eu-central-1 | AS16509
+host = 3.64.0.0
+
+++ eu-central-1-IPV6
+menu = eu-central-1 | Europe (Frankfurt) IPv6
+title = AWS Europe (Frankfurt) | eu-central-1 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d014:82b:3800::ec2
+
+++ eu-central-2
+menu = eu-central-2 | Europe (Zurich)
+title = AWS Europe (Zurich) | eu-central-2 | AS16509
+host = 16.18.0.0
+
+++ eu-central-2-IPV6
+menu = eu-central-2 | Europe (Zurich) IPv6
+title = AWS Europe (Zurich) | eu-central-2 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d019:d76:d300::ec2
+
+++ eu-north-1
+menu = eu-north-1 | Europe (Stockholm)
+title = AWS Europe (Stockholm) | eu-north-1 | AS16509
+host = 13.48.0.0
+
+++ eu-north-1-IPV6
+menu = eu-north-1 | Europe (Stockholm) IPv6
+title = AWS Europe (Stockholm) | eu-north-1 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d016:1d5:8d00::ec2
+
+++ eu-south-1
+menu = eu-south-1 | Europe (Milan)
+title = AWS Europe (Milan) | eu-south-1 | AS16509
+host = 15.160.0.0
+
+++ eu-south-1-IPV6
+menu = eu-south-1 | Europe (Milan) IPv6
+title = AWS Europe (Milan) | eu-south-1 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d01a:eab:cd00::ec2
+
+++ eu-south-2
+menu = eu-south-2 | Europe (Spain)
+title = AWS Europe (Spain) | eu-south-2 | AS16509
+host = 15.216.0.0
+
+++ eu-south-2-IPV6
+menu = eu-south-2 | Europe (Spain) IPv6
+title = AWS Europe (Spain) | eu-south-2 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d011:ca1:3800::ec2
+
+++ eu-west-1
+menu = eu-west-1 | Europe (Ireland)
+title = AWS Europe (Ireland) | eu-west-1 | AS16509
+host = 3.248.0.0
+
+++ eu-west-1-IPV6
+menu = eu-west-1 | Europe (Ireland) IPv6
+title = AWS Europe (Ireland) | eu-west-1 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d018:1412:e800::ec2
+
+++ eu-west-2
+menu = eu-west-2 | Europe (London)
+title = AWS Europe (London) | eu-west-2 | AS16509
+host = 3.8.0.0
+
+++ eu-west-2-IPV6
+menu = eu-west-2 | Europe (London) IPv6
+title = AWS Europe (London) | eu-west-2 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d01c:a34:5200::ec2
+
+++ eu-west-3
+menu = eu-west-3 | Europe (Paris)
+title = AWS Europe (Paris) | eu-west-3 | AS16509
+host = 13.36.0.0
+
+++ eu-west-3-IPV6
+menu = eu-west-3 | Europe (Paris) IPv6
+title = AWS Europe (Paris) | eu-west-3 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d012:46e:7e00::ec2
+
+++ eusc-de-east-1
+menu = eusc-de-east-1 | European Sovereign Cloud (Germany)
+title = AWS European Sovereign Cloud (Germany) | eusc-de-east-1 | AS214101
+host = 51.72.0.0
+
+++ eusc-de-east-1-IPV6
+menu = eusc-de-east-1 | European Sovereign Cloud (Germany) IPv6
+title = AWS European Sovereign Cloud (Germany) | eusc-de-east-1 | AS214101 IPv6
+probe = FPing6
+host = 2001:3fc1:81a9:f600::ec2
+
+++ il-central-1
+menu = il-central-1 | Israel (Tel Aviv)
+title = AWS Israel (Tel Aviv) | il-central-1 | AS16509
+host = 16.164.0.0
+
+++ il-central-1-IPV6
+menu = il-central-1 | Israel (Tel Aviv) IPv6
+title = AWS Israel (Tel Aviv) | il-central-1 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d025:16d:7200::ec2
+
+++ me-central-1
+menu = me-central-1 | Middle East (UAE)
+title = AWS Middle East (UAE) | me-central-1 | AS16509
+host = 3.28.180.35
+
+++ me-central-1-IPV6
+menu = me-central-1 | Middle East (UAE) IPv6
+title = AWS Middle East (UAE) | me-central-1 | AS16509 IPv6
+probe = FPing6
+host = 2406:da17:2b5:b900::ec2
+
+++ me-south-1
+menu = me-south-1 | Middle East (Bahrain)
+title = AWS Middle East (Bahrain) | me-south-1 | AS16509
+host = 15.184.0.253
+
+++ me-south-1-IPV6
+menu = me-south-1 | Middle East (Bahrain) IPv6
+title = AWS Middle East (Bahrain) | me-south-1 | AS16509 IPv6
+probe = FPing6
+host = 2a05:d01e:5f1:8a00::ec2
+
+++ me-south-1-mct-1
+menu = me-south-1-mct-1 | Muscat (Local Zone)
+title = AWS Muscat (Local Zone) | me-south-1-mct-1 | AS16509
+host = 15.220.161.219
+
+++ mx-central-1
+menu = mx-central-1 | Mexico (Central)
+title = AWS Mexico (Central) | mx-central-1 | AS16509
+host = 78.12.118.87
+
+++ mx-central-1-IPV6
+menu = mx-central-1 | Mexico (Central) IPv6
+title = AWS Mexico (Central) | mx-central-1 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f17:4934:a100::ec2
+
+++ sa-east-1
+menu = sa-east-1 | South America (Sao Paulo)
+title = AWS South America (Sao Paulo) | sa-east-1 | AS16509
+host = 15.228.0.0
+
+++ sa-east-1-IPV6
+menu = sa-east-1 | South America (Sao Paulo) IPv6
+title = AWS South America (Sao Paulo) | sa-east-1 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f1e:bac:700::ec2
+
+++ us-east-1
+menu = us-east-1 | US East (N. Virginia)
+title = AWS US East (N. Virginia) | us-east-1 | AS14618
+host = 3.80.0.0
+
+++ us-east-1-IPV6
+menu = us-east-1 | US East (N. Virginia) IPv6
+title = AWS US East (N. Virginia) | us-east-1 | AS14618 IPv6
+probe = FPing6
+host = 2600:1f18:1a39:d800::ec2
+
+++ us-east-2
+menu = us-east-2 | US East (Ohio)
+title = AWS US East (Ohio) | us-east-2 | AS16509
+host = 3.12.0.0
+
+++ us-east-2-IPV6
+menu = us-east-2 | US East (Ohio) IPv6
+title = AWS US East (Ohio) | us-east-2 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f16:89e:3600::ec2
+
+++ us-gov-east-1
+menu = us-gov-east-1 | GovCloud (US-East)
+title = AWS GovCloud (US-East) | us-gov-east-1 | AS8987
+host = 16.64.0.0
+
+++ us-gov-east-1-IPV6
+menu = us-gov-east-1 | GovCloud (US-East) IPv6
+title = AWS GovCloud (US-East) | us-gov-east-1 | AS8987 IPv6
+probe = FPing6
+host = 2600:1f15:8f0:d600::ec2
+
+++ us-gov-west-1
+menu = us-gov-west-1 | GovCloud (US-West)
+title = AWS GovCloud (US-West) | us-gov-west-1 | AS8987
+host = 3.30.0.254
+
+++ us-gov-west-1-IPV6
+menu = us-gov-west-1 | GovCloud (US-West) IPv6
+title = AWS GovCloud (US-West) | us-gov-west-1 | AS8987 IPv6
+probe = FPing6
+host = 2600:1f12:653:cc00::ec2
+
+++ us-west-1
+menu = us-west-1 | US West (N. California)
+title = AWS US West (N. California) | us-west-1 | AS16509
+host = 13.52.0.0
+
+++ us-west-1-IPV6
+menu = us-west-1 | US West (N. California) IPv6
+title = AWS US West (N. California) | us-west-1 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f1c:4bd:f000::ec2
+
+++ us-west-2
+menu = us-west-2 | US West (Oregon)
+title = AWS US West (Oregon) | us-west-2 | AS16509
+host = 16.144.0.0
+
+++ us-west-2-IPV6
+menu = us-west-2 | US West (Oregon) IPv6
+title = AWS US West (Oregon) | us-west-2 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f14:2d33:9300::ec2
+
+++ us-west-2-lax-1
+menu = us-west-2-lax-1 | Los Angeles (Local Zone)
+title = AWS Los Angeles (Local Zone) | us-west-2-lax-1 | AS16509
+host = 15.253.0.254
+
+++ us-west-2-lax-1-IPV6
+menu = us-west-2-lax-1 | Los Angeles (Local Zone) IPv6
+title = AWS Los Angeles (Local Zone) | us-west-2-lax-1 | AS16509 IPv6
+probe = FPing6
+host = 2600:1f1f:766:7700::ec2
+
+#####################
+
 + AF
 menu = AF - Africa
 title = AF - Africa
@@ -439,6 +895,168 @@ title = 1&1 Versatel Deutschland | AS8881 IPv6
 probe = FPing6
 host = 2001:1438:2:4::9
 
+++ GB
+menu = GB - United Kingdom
+title = GB - United Kingdom
+
++++ 2856
+menu = BT | AS2856
+title = BT | AS2856
+host = 109.159.255.41
+
++++ 2856-IPV6
+menu = BT | AS2856 IPv6
+title = BT | AS2856 IPv6
+probe = FPing6
+host = 2a00:2380:13::11f
+
++++ 5607
+menu = Sky UK | AS5607
+title = Sky UK | AS5607
+host = 90.223.193.1
+
++++ 5607-IPV6
+menu = Sky UK | AS5607 IPv6
+title = Sky UK | AS5607 IPv6
+probe = FPing6
+host = 2a02:c7a:6::1
+
++++ 5089
+menu = Virgin Media | AS5089
+title = Virgin Media | AS5089
+host = 62.253.162.237
+
++++ 5089-IPV6
+menu = Virgin Media | AS5089 IPv6
+title = Virgin Media | AS5089 IPv6
+probe = FPing6
+host = 2a02:8880::1
+
++++ 13285
+menu = TalkTalk | AS13285
+title = TalkTalk | AS13285
+host = 212.1.130.10
+
++++ 13285-IPV6
+menu = TalkTalk | AS13285 IPv6
+title = TalkTalk | AS13285 IPv6
+probe = FPing6
+host = 2a0b:db00::1
+
++++ 5378
+menu = Vodafone UK | AS5378
+title = Vodafone UK | AS5378
+host = 90.255.252.1
+
++++ 206067
+menu = Three UK | AS206067
+title = Three UK | AS206067
+host = 92.40.248.1
+
++++ 206067-IPV6
+menu = Three UK | AS206067 IPv6
+title = Three UK | AS206067 IPv6
+probe = FPing6
+host = 2a04:4a42:9400::1
+
++++ 35228
+menu = O2 / Virgin Media O2 | AS35228
+title = O2 / Virgin Media O2 | AS35228
+host = 87.194.218.1
+
++++ 35228-IPV6
+menu = O2 / Virgin Media O2 | AS35228 IPv6
+title = O2 / Virgin Media O2 | AS35228 IPv6
+probe = FPing6
+host = 2a03:dd00:821::1
+
++++ 212655
+menu = YouFibre | AS212655
+title = YouFibre | AS212655
+host = 45.92.46.27
+
++++ 212655-IPV6
+menu = YouFibre | AS212655 IPv6
+title = YouFibre | AS212655 IPv6
+probe = FPing6
+host = 2a0e:1d42:0:16:9::111
+
++++ 56478
+menu = Hyperoptic | AS56478
+title = Hyperoptic | AS56478
+host = 89.32.120.1
+
++++ 51809
+menu = BRSK | AS51809
+title = BRSK | AS51809
+host = 104.238.40.1
+
++++ 51809-IPV6
+menu = BRSK | AS51809 IPv6
+title = BRSK | AS51809 IPv6
+probe = FPing6
+host = 2a10:d580::1
+
++++ 13037
+menu = Zen Internet | AS13037
+title = Zen Internet | AS13037
+host = 212.23.8.1
+
++++ 13037-IPV6
+menu = Zen Internet | AS13037 IPv6
+title = Zen Internet | AS13037 IPv6
+probe = FPing6
+host = 2a02:8010:7:1::53
+
++++ 20712
+menu = Andrews & Arnold | AS20712
+title = Andrews & Arnold | AS20712
+host = 194.4.174.1
+
++++ 20712-IPV6
+menu = Andrews & Arnold | AS20712 IPv6
+title = Andrews & Arnold | AS20712 IPv6
+probe = FPing6
+host = 2001:8b0:0:30::51bb:1e29
+
++++ 212683
+menu = Olilo | AS212683
+title = Olilo | AS212683
+host = 158.173.146.1
+
++++ 12496
+menu = IDNet | AS12496
+title = IDNet | AS12496
+host = 212.69.32.1
+
++++ 12496-IPV6
+menu = IDNet | AS12496 IPv6
+title = IDNet | AS12496 IPv6
+probe = FPing6
+host = 2a02:390:feec:90cc::2
+
++++ 786
+menu = Jisc / Janet | AS786
+title = Jisc / Janet | AS786
+host = 194.81.227.226
+
++++ 786-IPV6
+menu = Jisc / Janet | AS786 IPv6
+title = Jisc / Janet | AS786 IPv6
+probe = FPing6
+host = 2001:630:0:44::e2
+
++++ 44684
+menu = Mythic Beasts | AS44684
+title = Mythic Beasts | AS44684
+host = 93.93.128.67
+
++++ 44684-IPV6
+menu = Mythic Beasts | AS44684 IPv6
+title = Mythic Beasts | AS44684 IPv6
+probe = FPing6
+host = 2a00:1098:0:80:1000::10
+
 ++ NL
 menu = NL - Netherlands
 title = NL - Netherlands
@@ -446,7 +1064,13 @@ title = NL - Netherlands
 +++ 15435
 menu = DELTA Fiber | AS15435
 title = DELTA Fiber | AS15435
-host = 62.45.0.1
+host = 62.45.45.111
+
++++ 15435-IPV6
+menu = DELTA Fiber | AS15435 IPv6
+title = DELTA Fiber | AS15435 IPv6
+probe = FPing6
+host = 2001:4c3a:100:b::111
 
 +++ 1136
 menu = KPN | AS1136
@@ -479,7 +1103,12 @@ host = 217.102.208.1
 menu = VodafoneZiggo | AS33915 IPv6
 title = VodafoneZiggo | AS33915 IPv6
 probe = FPing6
-host = 2a00:18c8:0:1::1:53
+host = 2a00:18c9:f001:1002::e
+
++++ 31615
+menu = Odido Mobile (fka. T-Mobile) | AS31615
+title = Odido Mobile (fka. T-Mobile) | AS31615
+host = 178.228.21.80
 
 +++ 35133
 menu = Eranium | AS35133
@@ -491,6 +1120,88 @@ menu = Eranium | AS35133 IPv6
 title = Eranium | AS35133 IPv6
 probe = FPing6
 host = smokeping-ams-nl.eranium.net
+
++++ 1103
+menu = SURF | AS1103
+title = SURF | AS1103
+host = 192.87.106.101
+
++++ 1103-IPV6
+menu = SURF | AS1103 IPv6
+title = SURF | AS1103 IPv6
+probe = FPing6
+host = 2001:610:1:800a:192:87:106:101
+
++++ 62041
+menu = Telegram | AS62041
+title = Telegram | AS62041
+host = 149.154.167.51
+
++++ 62041-IPV6
+menu = Telegram | AS62041 IPv6
+title = Telegram | AS62041 IPv6
+probe = FPing6
+host = 2001:67c:4e8:f002::a
+
++++ 43350
+menu = NFOrce | AS43350
+title = NFOrce | AS43350
+host = 37.143.33.15
+
++++ 43350-IPV6
+menu = NFOrce | AS43350 IPv6
+title = NFOrce | AS43350 IPv6
+probe = FPing6
+host = 2a00:1768:2000:2:1::1
+
++++ 60781
+menu = LeaseWeb | AS60781
+title = LeaseWeb | AS60781
+host = 185.51.192.48
+
++++ 60781-IPV6
+menu = LeaseWeb | AS60781 IPv6
+title = LeaseWeb | AS60781 IPv6
+probe = FPing6
+host = 2a01:b2e0:2::48
+
++++ 59642
+menu = Cherry Servers | AS59642
+title = Cherry Servers | AS59642
+host = 84.32.189.210
+
++++ 59642-IPV6
+menu = Cherry Servers | AS59642 IPv6
+title = Cherry Servers | AS59642 IPv6
+probe = FPing6
+host = 2a02:ae01:0:1::3
+
++++ 60558
+menu = Phoenix NAP | AS60558
+title = Phoenix NAP | AS60558
+host = 185.62.36.1
+
++++ 60558-IPV6
+menu = Phoenix NAP | AS60558 IPv6
+title = Phoenix NAP | AS60558 IPv6
+probe = FPing6
+host = 2a00:8860:10d::1
+
++++ 215125
+menu = Church of Cyberology | AS215125
+title = Church of Cyberology | AS215125
+host = 192.42.116.1
+
++++ 400587
+menu = Ryamer | AS400587
+title = Ryamer | AS400587
+host = 85.155.231.254
+
++++ 400587-IPV6
+menu = Ryamer | AS400587 IPv6
+title = Ryamer | AS400587 IPv6
+probe = FPing6
+host = 2602:fb95:398::ffff:254
 
 ++ SE
 menu = SE - Sweden
@@ -512,6 +1223,12 @@ menu = Telia Sweden | AS3301
 title = Telia Sweden | AS3301
 host = 81.227.169.1
 
++++ 3301-IPV6
+menu = Telia Sweden | AS3301 IPv6
+title = Telia Sweden | AS3301 IPv6
+probe = FPing6
+host = 2001:2040:c001:101::5
+
 +++ 1299
 menu = Arelion (fka. Telia Carrier) | AS1299
 title = Arelion (fka. Telia Carrier) | AS1299
@@ -522,25 +1239,82 @@ menu = Bahnhof | AS8473
 title = Bahnhof | AS8473
 host = 46.59.116.178
 
++++ 8473-IPV6
+menu = Bahnhof | AS8473 IPv6
+title = Bahnhof | AS8473 IPv6
+probe = FPing6
+host = 2001:9b0:1337:300::2
+
 +++ 1257
 menu = Tele2 Sweden | AS1257
 title = Tele2 Sweden | AS1257
 host = 77.218.34.1
+
++++ 1257-IPV6
+menu = Tele2 Sweden | AS1257 IPv6
+title = Tele2 Sweden | AS1257 IPv6
+probe = FPing6
+host = 2a00:801:103:8::f00d
 
 +++ 2119
 menu = Telenor | AS2119
 title = Telenor | AS2119
 host = 62.119.218.158
 
++++ 2119-IPV6
+menu = Telenor | AS2119 IPv6
+title = Telenor | AS2119 IPv6
+probe = FPing6
+host = 2a02:1400:0:20c::1
+
 +++ 44034
 menu = Hi3G / 3 Sverige | AS44034
 title = Hi3G / 3 Sverige | AS44034
 host = 95.209.201.24
 
++++ 44034-IPV6
+menu = Hi3G / 3 Sverige | AS44034 IPv6
+title = Hi3G / 3 Sverige | AS44034 IPv6
+probe = FPing6
+host = 2a02:aa0::53
+
 +++ 29518
 menu = Bredband 2 Sweden | AS29518
 title = Bredband 2 Sweden | AS29518
 host = 193.183.175.14
+
++++ 3399
+menu = Obenet | AS3399
+title = Obenet | AS3399
+host = 178.132.74.46
+
++++ 3399-IPV6
+menu = Obenet | AS3399 IPv6
+title = Obenet | AS3399 IPv6
+probe = FPing6
+host = 2a07:5cc0:0:5::53
+
++++ 400587
+menu = Ryamer | AS400587
+title = Ryamer | AS400587
+host = 85.155.231.0
+
++++ 400587-IPV6
+menu = Ryamer | AS400587 IPv6
+title = Ryamer | AS400587 IPv6
+probe = FPing6
+host = 2602:fb95:298::ffff:254
+
++++ 12552
+menu = GlobalConnect (fka. IP-Only) | AS12552
+title = GlobalConnect (fka. IP-Only) | AS12552
+host = 83.145.23.2
+
++++ 12552-IPV6
+menu = GlobalConnect (fka. IP-Only) | AS12552 IPv6
+title = GlobalConnect (fka. IP-Only) | AS12552 IPv6
+probe = FPing6
+host = 2a00:d91:2:9::2
 
 +++ 2603
 menu = NORDUnet | AS2603
@@ -607,6 +1381,71 @@ title = Ssmidge Technologies | AS60900 IPv6
 probe = FPing6
 host = 2602:f50c:210::1
 
++++ 577
+menu = Bell Canada | AS577
+title = Bell Canada | AS577
+host = 207.164.234.42
+
++++ 577-IPV6
+menu = Bell Canada | AS577 IPv6
+title = Bell Canada | AS577 IPv6
+probe = FPing6
+host = 2605:b100:81::1
+
++++ 852
+menu = TELUS Communications | AS852
+title = TELUS Communications | AS852
+host = 206.108.17.63
+
++++ 852-IPV6
+menu = TELUS Communications | AS852 IPv6
+title = TELUS Communications | AS852 IPv6
+probe = FPing6
+host = 2001:569:fff:1::7
+
++++ 812
+menu = Rogers Communications | AS812
+title = Rogers Communications | AS812
+host = 99.212.37.1
+
++++ 812-IPV6
+menu = Rogers Communications | AS812 IPv6
+title = Rogers Communications | AS812 IPv6
+probe = FPing6
+host = 2606:f900:8103::1
+
++++ 5769
+menu = Vidéotron | AS5769
+title = Vidéotron | AS5769
+host = 24.200.0.4
+
++++ 5769-IPV6
+menu = Vidéotron | AS5769 IPv6
+title = Vidéotron | AS5769 IPv6
+probe = FPing6
+host = 2607:fa48:2:8:6:0:1:13
+
++++ 803
+menu = SaskTel | AS803
+title = SaskTel | AS803
+host = 104.255.48.1
+
++++ 398721
+menu = Oxio | AS398721
+title = Oxio | AS398721
+host = 207.60.64.1
+
++++ 271
+menu = BCNET | AS271
+title = BCNET | AS271
+host = 128.189.4.5
+
++++ 271-IPV6
+menu = BCNET | AS271 IPv6
+title = BCNET | AS271 IPv6
+probe = FPing6
+host = 2607:f8f0:1000:1::5
+
 ++ US
 menu = US - United States
 title = US - United States
@@ -638,6 +1477,12 @@ menu = Verizon Business | AS701
 title = Verizon Business | AS701
 host = 137.39.8.11
 
++++ 701-IPV6
+menu = Verizon Business | AS701 IPv6
+title = Verizon Business | AS701 IPv6
+probe = FPing6
+host = 2600:4040:1000::1
+
 +++ 13333
 menu = Consolidated Communications | AS13333
 title = Consolidated Communications | AS13333
@@ -646,13 +1491,13 @@ host = 72.22.1.3
 +++ 20055
 menu = Ziply Fiber | AS20055
 title = Ziply Fiber | AS20055
-host = 206.166.253.25
+host = 137.83.56.1
 
 +++ 20055-IPV6
 menu = Ziply Fiber | AS20055 IPv6
 title = Ziply Fiber | AS20055 IPv6
 probe = FPing6
-host = 2605:21c0:fe00:1::25
+host = 2001:506:39::1
 
 +++ 4181
 menu = TDS Telecom | AS4181
@@ -662,18 +1507,24 @@ host = 216.165.129.158
 +++ 5650
 menu = Frontier | AS5650
 title = Frontier | AS5650
-host = 66.133.129.56
+host = 50.48.212.201
 
 +++ 5650-IPV6
 menu = Frontier | AS5650 IPv6
 title = Frontier | AS5650 IPv6
 probe = FPing6
-host = 2001:1960:20::56
+host = 2001:1960:20:1030:400::201
 
 +++ 6128
 menu = Cablevision Systems Corp | AS6128
 title = Cablevision Systems Corp | AS6128
-host = 167.206.237.230
+host = 142.54.64.1
+
++++ 6128-IPV6
+menu = Cablevision Systems Corp | AS6128 IPv6
+title = Cablevision Systems Corp | AS6128 IPv6
+probe = FPing6
+host = 2600:480a::1
 
 +++ 46375
 menu = Sonic | AS46375
@@ -687,14 +1538,62 @@ probe = FPing6
 host = 2001:5a8::11
 
 +++ 6079
-menu = RCN | AS6079
-title = RCN | AS6079
+menu = Astound Broadband (fka. RCN) | AS6079
+title = Astound Broadband (fka. RCN) | AS6079
 host = 207.172.156.186
+
++++ 6079-IPV6
+menu = Astound Broadband (fka. RCN) | AS6079 IPv6
+title = Astound Broadband (fka. RCN) | AS6079 IPv6
+probe = FPing6
+host = 2610:80:0:10e::20
 
 +++ 27364
 menu = Armstrong | AS27364
 title = Armstrong | AS27364
 host = 24.154.5.205
+
++++ 21928
+menu = T-Mobile USA | AS21928
+title = T-Mobile USA | AS21928
+host = 208.54.32.1
+
++++ 6167
+menu = Verizon Wireless | AS6167
+title = Verizon Wireless | AS6167
+host = 155.146.128.1
+
++++ 20115
+menu = Charter / Spectrum | AS20115
+title = Charter / Spectrum | AS20115
+host = 24.216.90.1
+
++++ 20115-IPV6
+menu = Charter / Spectrum | AS20115 IPv6
+title = Charter / Spectrum | AS20115 IPv6
+probe = FPing6
+host = 2602:10e:5::1
+
++++ 22773
+menu = Cox Communications | AS22773
+title = Cox Communications | AS22773
+host = 72.195.253.1
+
++++ 22773-IPV6
+menu = Cox Communications | AS22773 IPv6
+title = Cox Communications | AS22773 IPv6
+probe = FPing6
+host = 2001:579:54::1
+
++++ 16591
+menu = Google Fiber | AS16591
+title = Google Fiber | AS16591
+host = 136.32.16.1
+
++++ 46811
+menu = Zentro (fka. SilverIP) | AS46811
+title = Zentro (fka. SilverIP) | AS46811
+host = 198.54.104.1
 
 +++ 394358
 menu = NC SECU | AS394358
