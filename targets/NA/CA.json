@@ -4,7 +4,7 @@
     "asn": 1403,
     "ipv4": "96.127.255.94",
     "ipv6": "2606:6d00:0:99::b1b9",
-    "location": "Montreal, QC, CA",
+    "location": "Montreal, QC",
     "category": "isp"
   },
   {
@@ -12,7 +12,7 @@
     "asn": 835,
     "ipv4": "170.39.230.155",
     "ipv6": "2602:fd50:0:f::3",
-    "location": "Toronto, ON, CA",
+    "location": "Toronto, ON",
     "category": "content"
   },
   {
@@ -20,7 +20,63 @@
     "asn": 60900,
     "ipv4": "170.39.49.1",
     "ipv6": "2602:f50c:210::1",
-    "location": "Montreal, QC, CA",
+    "location": "Montreal, QC",
     "category": "isp"
+  },
+  {
+    "name": "Bell Canada",
+    "asn": 577,
+    "ipv4": "207.164.234.42",
+    "ipv6": "2605:b100:81::1",
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "TELUS Communications",
+    "asn": 852,
+    "ipv4": "206.108.17.63",
+    "ipv6": "2001:569:fff:1::7",
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Rogers Communications",
+    "asn": 812,
+    "ipv4": "99.212.37.1",
+    "ipv6": "2606:f900:8103::1",
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Vidéotron",
+    "asn": 5769,
+    "ipv4": "24.200.0.4",
+    "ipv6": "2607:fa48:2:8:6:0:1:13",
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "SaskTel",
+    "asn": 803,
+    "ipv4": "104.255.48.1",
+    "ipv6": false,
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Oxio",
+    "asn": 398721,
+    "ipv4": "207.60.64.1",
+    "ipv6": false,
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "BCNET",
+    "asn": 271,
+    "ipv4": "128.189.4.5",
+    "ipv6": "2607:f8f0:1000:1::5",
+    "location": false,
+    "category": "edu"
   }
 ]

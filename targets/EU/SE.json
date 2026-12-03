@@ -11,7 +11,7 @@
         "name": "Telia Sweden",
         "asn": 3301,
         "ipv4": "81.227.169.1",
-        "ipv6": false,
+        "ipv6": "2001:2040:c001:101::5",
         "location": "Stockholm",
         "category": "isp"
     },
@@ -27,7 +27,7 @@
         "name": "Bahnhof",
         "asn": 8473,
         "ipv4": "46.59.116.178",
-        "ipv6": false,
+        "ipv6": "2001:9b0:1337:300::2",
         "location": "Stockholm",
         "category": "isp"
     },
@@ -35,7 +35,7 @@
         "name": "Tele2 Sweden",
         "asn": 1257,
         "ipv4": "77.218.34.1",
-        "ipv6": false,
+        "ipv6": "2a00:801:103:8::f00d",
         "location": "Stockholm",
         "category": "isp"
     },
@@ -43,7 +43,7 @@
         "name": "Telenor",
         "asn": 2119,
         "ipv4": "62.119.218.158",
-        "ipv6": false,
+        "ipv6": "2a02:1400:0:20c::1",
         "location": "Stockholm",
         "category": "isp"
     },
@@ -51,7 +51,7 @@
         "name": "Hi3G / 3 Sverige",
         "asn": 44034,
         "ipv4": "95.209.201.24",
-        "ipv6": false,
+        "ipv6": "2a02:aa0::53",
         "location": "Stockholm",
         "category": "isp"
     },
@@ -60,6 +60,30 @@
         "asn": 29518,
         "ipv4": "193.183.175.14",
         "ipv6": false,
+        "location": "Stockholm",
+        "category": "isp"
+    },
+    {
+        "name": "Obenet",
+        "asn": 3399,
+        "ipv4": "178.132.74.46",
+        "ipv6": "2a07:5cc0:0:5::53",
+        "location": "Stockholm",
+        "category": "isp"
+    },
+    {
+        "name": "Ryamer",
+        "asn": 400587,
+        "ipv4": "85.155.231.0",
+        "ipv6": "2602:fb95:298::ffff:254",
+        "location": "Stockholm",
+        "category": "content"
+    },
+    {
+        "name": "GlobalConnect (fka. IP-Only)",
+        "asn": 12552,
+        "ipv4": "83.145.23.2",
+        "ipv6": "2a00:d91:2:9::2",
         "location": "Stockholm",
         "category": "isp"
     },

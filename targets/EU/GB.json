@@ -1,0 +1,130 @@
+[
+    {
+        "name": "BT",
+        "asn": 2856,
+        "ipv4": "109.159.255.41",
+        "ipv6": "2a00:2380:13::11f",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Sky UK",
+        "asn": 5607,
+        "ipv4": "90.223.193.1",
+        "ipv6": "2a02:c7a:6::1",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Virgin Media",
+        "asn": 5089,
+        "ipv4": "62.253.162.237",
+        "ipv6": "2a02:8880::1",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "TalkTalk",
+        "asn": 13285,
+        "ipv4": "212.1.130.10",
+        "ipv6": "2a0b:db00::1",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Vodafone UK",
+        "asn": 5378,
+        "ipv4": "90.255.252.1",
+        "ipv6": false,
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Three UK",
+        "asn": 206067,
+        "ipv4": "92.40.248.1",
+        "ipv6": "2a04:4a42:9400::1",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "O2 / Virgin Media O2",
+        "asn": 35228,
+        "ipv4": "87.194.218.1",
+        "ipv6": "2a03:dd00:821::1",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "YouFibre",
+        "asn": 212655,
+        "ipv4": "45.92.46.27",
+        "ipv6": "2a0e:1d42:0:16:9::111",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Hyperoptic",
+        "asn": 56478,
+        "ipv4": "89.32.120.1",
+        "ipv6": false,
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "BRSK",
+        "asn": 51809,
+        "ipv4": "104.238.40.1",
+        "ipv6": "2a10:d580::1",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Zen Internet",
+        "asn": 13037,
+        "ipv4": "212.23.8.1",
+        "ipv6": "2a02:8010:7:1::53",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Andrews & Arnold",
+        "asn": 20712,
+        "ipv4": "194.4.174.1",
+        "ipv6": "2001:8b0:0:30::51bb:1e29",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Olilo",
+        "asn": 212683,
+        "ipv4": "158.173.146.1",
+        "ipv6": false,
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "IDNet",
+        "asn": 12496,
+        "ipv4": "212.69.32.1",
+        "ipv6": "2a02:390:feec:90cc::2",
+        "location": false,
+        "category": "isp"
+    },
+    {
+        "name": "Jisc / Janet",
+        "asn": 786,
+        "ipv4": "194.81.227.226",
+        "ipv6": "2001:630:0:44::e2",
+        "location": false,
+        "category": "edu"
+    },
+    {
+        "name": "Mythic Beasts",
+        "asn": 44684,
+        "ipv4": "93.93.128.67",
+        "ipv6": "2a00:1098:0:80:1000::10",
+        "location": false,
+        "category": "content"
+    }
+]

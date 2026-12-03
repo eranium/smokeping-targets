@@ -19,7 +19,7 @@
     "name": "Verizon Business",
     "asn": 701,
     "ipv4": "137.39.8.11",
-    "ipv6": null,
+    "ipv6": "2600:4040:1000::1",
     "location": false,
     "category": "isp"
   },
@@ -27,15 +27,15 @@
     "name": "Consolidated Communications",
     "asn": 13333,
     "ipv4": "72.22.1.3",
-    "ipv6": null,
+    "ipv6": false,
     "location": false,
     "category": "isp"
   },
   {
     "name": "Ziply Fiber",
     "asn": 20055,
-    "ipv4": "206.166.253.25",
-    "ipv6": "2605:21c0:fe00:1::25",
+    "ipv4": "137.83.56.1",
+    "ipv6": "2001:506:39::1",
     "location": false,
     "category": "isp"
   },
@@ -43,23 +43,23 @@
     "name": "TDS Telecom",
     "asn": 4181,
     "ipv4": "216.165.129.158",
-    "ipv6": null,
+    "ipv6": false,
     "location": false,
     "category": "isp"
   },
   {
     "name": "Frontier",
     "asn": 5650,
-    "ipv4": "66.133.129.56",
-    "ipv6": "2001:1960:20::56",
+    "ipv4": "50.48.212.201",
+    "ipv6": "2001:1960:20:1030:400::201",
     "location": false,
     "category": "isp"
   },
   {
     "name": "Cablevision Systems Corp",
-    "asn":  6128 ,
-    "ipv4": "167.206.237.230",
-    "ipv6": null,
+    "asn": 6128,
+    "ipv4": "142.54.64.1",
+    "ipv6": "2600:480a::1",
     "location": false,
     "category": "isp"
   },
@@ -72,10 +72,10 @@
     "category": "isp"
   },
   {
-    "name": "RCN",
+    "name": "Astound Broadband (fka. RCN)",
     "asn": 6079,
     "ipv4": "207.172.156.186",
-    "ipv6": null,
+    "ipv6": "2610:80:0:10e::20",
     "location": false,
     "category": "isp"
   },
@@ -83,15 +83,63 @@
     "name": "Armstrong",
     "asn": 27364,
     "ipv4": "24.154.5.205",
-    "ipv6": null,
+    "ipv6": false,
     "location": false,
     "category": "isp"
   },
-    {
+  {
+    "name": "T-Mobile USA",
+    "asn": 21928,
+    "ipv4": "208.54.32.1",
+    "ipv6": false,
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Verizon Wireless",
+    "asn": 6167,
+    "ipv4": "155.146.128.1",
+    "ipv6": false,
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Charter / Spectrum",
+    "asn": 20115,
+    "ipv4": "24.216.90.1",
+    "ipv6": "2602:10e:5::1",
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Cox Communications",
+    "asn": 22773,
+    "ipv4": "72.195.253.1",
+    "ipv6": "2001:579:54::1",
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Google Fiber",
+    "asn": 16591,
+    "ipv4": "136.32.16.1",
+    "ipv6": false,
+    "location": false,
+    "category": "isp"
+  },
+  {
+    "name": "Zentro (fka. SilverIP)",
+    "asn": 46811,
+    "ipv4": "198.54.104.1",
+    "ipv6": false,
+    "location": "Chicago, IL",
+    "category": "isp"
+  },
+  {
     "name": "NC SECU",
     "asn": 394358,
     "ipv4": "204.174.4.247",
-    "ipv6": null,
+    "ipv6": false,
     "location": false,
     "category": "other"
   },
@@ -100,7 +148,7 @@
     "asn": 400587,
     "ipv4": "192.197.201.254",
     "ipv6": "2602:fb95:98::ffff:254",
-    "location": "San Francisco, CA, US",
+    "location": "San Francisco, CA",
     "category": "content"
   }
 ]
